@@ -1,0 +1,4059 @@
+[
+  {
+    "id": 1,
+    "question": "What should you inspect before using a power tool?",
+    "options": [
+      "The power cord for damage",
+      "The color of the tool",
+      "The manufacturer's logo",
+      "The storage box"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 2,
+    "question": "What must be done before performing maintenance on equipment?",
+    "options": [
+      "Notify the supervisor",
+      "Clean the area",
+      "Lock out and tag out",
+      "Wear gloves"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 3,
+    "question": "What information does WHMIS provide?",
+    "options": [
+      "Tool operating instructions",
+      "First aid procedures",
+      "Supplier and hazard information",
+      "Equipment maintenance logs"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 4,
+    "question": "What PPE is required when welding zinc, lead, or cadmium?",
+    "options": [
+      "Leather gloves",
+      "Face shield",
+      "Welding helmet",
+      "Approved respirator"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 5,
+    "question": "What extinguisher is used for a Class B fire?",
+    "options": [
+      "Water",
+      "CO₂",
+      "Multi-purpose dry chemical",
+      "Foam"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 6,
+    "question": "What information does an SDS (Safety Data Sheet) provide?",
+    "options": [
+      "Physical data and hazards",
+      "Tool warranty",
+      "Employee schedule"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 7,
+    "question": "What is a unique risk of pneumatic tools?",
+    "options": [
+      "Electric shock",
+      "High torque",
+      "Air hose bursting",
+      "Overheating"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 8,
+    "question": "What PPE is required when handling acid?",
+    "options": [
+      "Gloves only",
+      "Apron only",
+      "Face shield only",
+      "Goggles and face shield"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 9,
+    "question": "What symbol is used for Class D (flammable) materials?",
+    "options": [
+      "Red square",
+      "Blue circle",
+      "Yellow star",
+      "Orange diamond"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 10,
+    "question": "What does the symbol with a skull and crossbones indicate?",
+    "options": [
+      "Flammable",
+      "Corrosive",
+      "Toxic/Poison",
+      "Oxidizing"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 11,
+    "question": "Which plier is used to grip, bend, and cut wire?",
+    "options": [
+      "Needle-nose plier",
+      "Lineman's plier",
+      "Slip-joint plier",
+      "Locking plier"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 12,
+    "question": "Why should a file have a handle?",
+    "options": [
+      "To look professional",
+      "To prevent injuries",
+      "To increase filing speed",
+      "To store it easily"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 13,
+    "question": "What type of scraper is used to drill a 3-inch hole?",
+    "options": [
+      "Flat scraper",
+      "Hook scraper",
+      "Half-round scraper",
+      "Triangular scraper"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 14,
+    "question": "What drill is best for use in tight spaces?",
+    "options": [
+      "Hammer drill",
+      "Right-angle drill",
+      "Pistol-grip drill",
+      "Magnetic drill"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 15,
+    "question": "What is the minimum number of teeth that should contact the workpiece when sawing?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 16,
+    "question": "What characteristic does a mill file have?",
+    "options": [
+      "Curved teeth",
+      "Double-cut teeth",
+      "Safety edge",
+      "Tapered point"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 17,
+    "question": "How do you prevent a chisel from becoming tempered during sharpening?",
+    "options": [
+      "Oil it frequently",
+      "Use a file",
+      "Dip in water",
+      "Grind slowly"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 18,
+    "question": "What type of hammer is best for striking a chisel?",
+    "options": [
+      "Ball-peen hammer",
+      "Sledge hammer",
+      "Rubber mallet",
+      "Claw hammer"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 19,
+    "question": "What is the correct angle for sharpening a cold chisel?",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 20,
+    "question": "What should you do if a grinding wheel is cracked?",
+    "options": [
+      "Use it carefully",
+      "Replace it immediately",
+      "Repair it with epoxy",
+      "Reduce the speed"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 21,
+    "question": "In which direction should a reamer be withdrawn from a bore?",
+    "options": [
+      "Reverse direction",
+      "Same direction as cutting",
+      "It doesn't matter",
+      "Backward only"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 22,
+    "question": "What part of a lathe supports the workpiece opposite the headstock?",
+    "options": [
+      "Carriage",
+      "Tailstock",
+      "Tool post",
+      "Apron"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 23,
+    "question": "How can you extend the life of lathe ways?",
+    "options": [
+      "Keep them polished",
+      "Keep them clean and lubricated",
+      "Store tools on them"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 24,
+    "question": "How do you perform a ring test on a grinding wheel?",
+    "options": [
+      "Tap with metal hammer",
+      "Drop on concrete",
+      "Tap with soft material",
+      "Spin and listen"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 25,
+    "question": "What must be in place before starting a cut-off saw?",
+    "options": [
+      "Water cooling",
+      "Blade guard",
+      "Dust collector",
+      "Emergency stop"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 26,
+    "question": "What is the maximum diameter of a piece to be drilled in a drill press?",
+    "options": [
+      "5 inches",
+      "8 inches",
+      "10 inches",
+      "12 inches"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 27,
+    "question": "How do you identify the direction of sandpaper tape when the information is lost?",
+    "options": [
+      "By the color",
+      "By the adhesion direction",
+      "By the thickness",
+      "By the grit size"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 28,
+    "question": "How do you calculate tap drill size?",
+    "options": [
+      "Diameter - threads per inch",
+      "Diameter ÷ 2",
+      "Diameter + pitch",
+      "Diameter × 1.5"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 29,
+    "question": "How much material should be left for a reamer after drilling?",
+    "options": [
+      "1/64\"",
+      "1/32\"",
+      "1/16\"",
+      "1/8\""
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 30,
+    "question": "What is the maximum height of a heavy-duty industrial step ladder?",
+    "options": [
+      "4 m",
+      "6 m",
+      "8 m",
+      "10 m"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 31,
+    "question": "What is the maximum height of a scaffold without additional support?",
+    "options": [
+      "2× the base width",
+      "3× the base width",
+      "4× the base width",
+      "5× the base width"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 32,
+    "question": "What are sway braces on scaffolding?",
+    "options": [
+      "Horizontal supports",
+      "Diagonal arms for stability",
+      "Base plates",
+      "Guard rails"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 33,
+    "question": "What is the maximum free fall distance for a harness?",
+    "options": [
+      "0.6 m",
+      "1.0 m",
+      "1.2 m",
+      "1.8 m"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 34,
+    "question": "What is the minimum distance a ladder must extend above a landing?",
+    "options": [
+      "0.5 m",
+      "1.0 m",
+      "1.5 m",
+      "2.0 m"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 35,
+    "question": "What are typical dimensions of a scaffolding plank?",
+    "options": [
+      "25 × 150 mm",
+      "38 × 200 mm",
+      "50 × 250 mm",
+      "75 × 300 mm"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 36,
+    "question": "How much grease should be used in a high-speed bearing housing?",
+    "options": [
+      "Fully packed",
+      "1/3 full",
+      "1/2 full",
+      "3/4 full"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 37,
+    "question": "What does a high viscosity index indicate?",
+    "options": [
+      "Large change with temperature",
+      "Small change with temperature",
+      "No change with temperature",
+      "High density"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 38,
+    "question": "What is an advantage of using grease?",
+    "options": [
+      "Better cooling",
+      "Easier to filter",
+      "Acts as a heat exchange medium",
+      "Seals out contaminants"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 39,
+    "question": "What does viscosity describe in a lubricant?",
+    "options": [
+      "Color",
+      "Resistance to flow",
+      "Temperature"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 40,
+    "question": "What does oil look like when mixed with water?",
+    "options": [
+      "Clear",
+      "Dark",
+      "Milky",
+      "Foamy"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 41,
+    "question": "What type of lubrication is used in an enclosed gear system?",
+    "options": [
+      "Manual",
+      "Splash",
+      "Gravity",
+      "Wick"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 42,
+    "question": "What is the reading on the caliper shown?",
+    "options": [
+      "20.05 mm",
+      "20.50 mm",
+      "21.00 mm",
+      "19.95 mm"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)",
+    "needsImage": true
+  },
+  {
+    "id": 43,
+    "question": "What is the most accurate way to measure a bore?",
+    "options": [
+      "Inside calipers",
+      "Telescoping gauge and micrometer",
+      "Ruler",
+      "Tape measure"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 44,
+    "question": "What is the definition of tolerance in a technical drawing?",
+    "options": [
+      "The size of the part",
+      "The color of the lines",
+      "The material used",
+      "The allowable variation in size"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 45,
+    "question": "What tool is used to scribe a parallel line from a base?",
+    "options": [
+      "Caliper",
+      "Height gauge",
+      "Surface gauge",
+      "Dial indicator"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 46,
+    "question": "What parts of a micrometer contact the workpiece?",
+    "options": [
+      "Frame and thimble",
+      "Anvil and spindle",
+      "Sleeve and ratchet",
+      "Lock nut and barrel"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 47,
+    "question": "At what angle should a center punch be ground?",
+    "options": [
+      "60°",
+      "75°",
+      "90°",
+      "120°"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 48,
+    "question": "What is the reading on this caliper?",
+    "options": [
+      "1.125\"",
+      "1.250\"",
+      "1.375\"",
+      "1.500\""
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 49,
+    "question": "What is the reading on this micrometer?",
+    "options": [
+      "0.250\"",
+      "0.275\"",
+      "0.300\"",
+      "0.325\""
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 50,
+    "question": "What is the purpose of an adjustable C-wrench?",
+    "options": [
+      "Adjustable jaw width",
+      "Adjustable handle length",
+      "Adjustable spindle length",
+      "Adjustable angle"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 51,
+    "question": "How do you calibrate a micrometer if it reads incorrectly?",
+    "options": [
+      "Replace the spindle",
+      "Adjust the sleeve",
+      "Oil the thimble",
+      "File the anvil"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 52,
+    "question": "What are five mechanical properties of metals?",
+    "options": [
+      "Weight, color, density, volume, mass",
+      "Hardness, ductility, toughness, tensile strength, machinability",
+      "Conductivity, magnetism, elasticity, plasticity, reflectivity",
+      "Grain size, texture, finish, hardness, color"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 53,
+    "question": "What is the surface appearance of cold-rolled steel?",
+    "options": [
+      "Grey surface",
+      "Black scale",
+      "Shiny silver",
+      "Dull red"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 54,
+    "question": "What heat treatment process restores grain structure?",
+    "options": [
+      "Hardening",
+      "Annealing",
+      "Tempering",
+      "Normalizing"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 55,
+    "question": "What process relieves stress caused by hardening?",
+    "options": [
+      "Quenching",
+      "Tempering",
+      "Annealing",
+      "Case hardening"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 56,
+    "question": "How can machinability be improved in steel?",
+    "options": [
+      "Add lead",
+      "Add carbon",
+      "Increase hardness"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 57,
+    "question": "What is the purpose of annealing?",
+    "options": [
+      "Increase hardness",
+      "Relieve stress",
+      "Soften metal",
+      "Remove scale"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 58,
+    "question": "What should you close first in case of a torch fire?",
+    "options": [
+      "Acetylene valve",
+      "Oxygen valve",
+      "Both at once",
+      "Flashback arrestor"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 59,
+    "question": "Why is flux used in oxy-fuel welding?",
+    "options": [
+      "To increase heat",
+      "To clean the metal",
+      "To reduce oxidation",
+      "To speed up cooling"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 60,
+    "question": "What material should acetylene fittings be made of?",
+    "options": [
+      "Copper",
+      "Red brass",
+      "Yellow brass",
+      "Aluminum"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 61,
+    "question": "How do you test for gas leaks?",
+    "options": [
+      "Match flame",
+      "Soapy water",
+      "Smell",
+      "Pressure drop only"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 62,
+    "question": "What is the maximum pressure for acetylene?",
+    "options": [
+      "15 psi",
+      "30 psi",
+      "50 psi",
+      "100 psi"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 63,
+    "question": "What controls the arc in plasma arc cutting?",
+    "options": [
+      "Plasma gas",
+      "Ionized gas",
+      "Shielding gas",
+      "Compressed air"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 64,
+    "question": "What is a disadvantage of plasma arc cutting?",
+    "options": [
+      "Slow speed",
+      "High cost",
+      "Large heat-affected zone",
+      "Cannot cut thick metal"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 65,
+    "question": "When using a bar to cut with PAC, what distance should be maintained?",
+    "options": [
+      "Full nozzle diameter",
+      "Half nozzle diameter",
+      "Quarter nozzle diameter",
+      "Twice nozzle diameter"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 66,
+    "question": "What should be used when attaching a sling directly to a hook?",
+    "options": [
+      "Thimble",
+      "Shackle",
+      "Eye bolt",
+      "Wire rope clip"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 67,
+    "question": "What is important when installing a shoulder eyebolt?",
+    "options": [
+      "Lubricate threads",
+      "Hand tighten only",
+      "Ensure shoulder is seated"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 68,
+    "question": "What is being calculated in the image shown?",
+    "options": [
+      "Sling angle",
+      "Load weight",
+      "Hoist load capacity",
+      "Center of gravity"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)",
+    "needsImage": true
+  },
+  {
+    "id": 69,
+    "question": "What is the load limit of a wire rope?",
+    "options": [
+      "2000 lbs",
+      "3000 lbs",
+      "4000 lbs",
+      "5000 lbs"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 70,
+    "question": "What knot is shown in the image?",
+    "options": [
+      "Reef knot",
+      "Bowline",
+      "Clove hitch",
+      "Figure eight"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)",
+    "needsImage": true
+  },
+  {
+    "id": 71,
+    "question": "What defines a wire rope besides strands and core?",
+    "options": [
+      "Length",
+      "Lay",
+      "Diameter",
+      "Color"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 72,
+    "question": "What is the load capacity of two slings at 30°?",
+    "options": [
+      "10,000 lbs",
+      "12,000 lbs",
+      "15,000 lbs",
+      "17,000 lbs"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 73,
+    "question": "What is the loss factor when using a choker hitch?",
+    "options": [
+      "10%",
+      "25%",
+      "50%",
+      "75%"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 74,
+    "question": "What is the minimum safety factor for a sling in basket configuration?",
+    "options": [
+      "3:1",
+      "5:1",
+      "7:1",
+      "10:1"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 75,
+    "question": "How is the load limit established for a sling?",
+    "options": [
+      "By color",
+      "By manufacturer's tag",
+      "By length",
+      "By age"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 76,
+    "question": "What sign is shown in the image?",
+    "options": [
+      "Danger",
+      "Stop",
+      "Caution",
+      "Warning"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)",
+    "needsImage": true
+  },
+  {
+    "id": 77,
+    "question": "At what wear percentage should a hook be removed from service?",
+    "options": [
+      "5%",
+      "10%",
+      "15%",
+      "20%"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 78,
+    "question": "What is the best approach to resolve a conflict?",
+    "options": [
+      "Ignore it",
+      "Argue your point",
+      "Call a supervisor",
+      "Listen"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 79,
+    "question": "What document lists the type, quantity, and details of shipped materials?",
+    "options": [
+      "Bill of Lading",
+      "Purchase order",
+      "Work order",
+      "Invoice"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 80,
+    "question": "What are the four elements of communication?",
+    "options": [
+      "Sender, message, channel, receiver",
+      "Talk, listen, write, read",
+      "Email, phone, text, face-to-face",
+      "Question, answer, feedback, noise"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 81,
+    "question": "What does a cross-section view in a drawing show?",
+    "options": [
+      "External dimensions",
+      "Internal features",
+      "Color of material",
+      "Assembly sequence"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 82,
+    "question": "What should be installed to prevent vibration in a pump base?",
+    "options": [
+      "Gasket",
+      "Shim",
+      "Lock washer",
+      "Spring"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 83,
+    "question": "What is the correct way to attach a gear to a shaft?",
+    "options": [
+      "Clavis shaft",
+      "Key and keyway",
+      "Set screw",
+      "Press fit only"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 84,
+    "question": "What are the two main thread classification systems?",
+    "options": [
+      "ASME and metric",
+      "ISO and Imperial",
+      "ASME and ISO"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 85,
+    "question": "What organization sets thread standards?",
+    "options": [
+      "OSHA",
+      "ANSI",
+      "CSA",
+      "ISO and ASME"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 86,
+    "question": "What bolt is used in a counterbore application?",
+    "options": [
+      "Carriage bolt",
+      "Cap screw",
+      "Lag bolt",
+      "Machine screw"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 87,
+    "question": "What should be used if a shaft spins freely inside a gear?",
+    "options": [
+      "Set screw",
+      "Key",
+      "Adhesive",
+      "Weld"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 88,
+    "question": "What is the tap drill size for a 3/8\"-16 thread?",
+    "options": [
+      "5/16\"",
+      "11/32\"",
+      "3/8\"",
+      "7/16\""
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 89,
+    "question": "Which side of a die should start first?",
+    "options": [
+      "Tapered side",
+      "Flat side",
+      "Marked side",
+      "Any side"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 90,
+    "question": "What is the term for the distance a nut moves along a bolt in one revolution?",
+    "options": [
+      "Pitch",
+      "Lead"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 91,
+    "question": "What does the \"10\" mean in a 10-32 machine screw?",
+    "options": [
+      "Length",
+      "Threads per inch",
+      "Outside diameter",
+      "Head size"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 92,
+    "question": "What does the dimension line between hole centers indicate?",
+    "options": [
+      "Hole diameter",
+      "Center-to-center distance",
+      "Wall thickness",
+      "Overall length"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 93,
+    "question": "What is being measured in the bushing drawing?",
+    "options": [
+      "Outer diameter",
+      "Inner diameter",
+      "Length",
+      "Flange thickness"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 94,
+    "question": "How many inches are in 20 feet?",
+    "options": [
+      "120",
+      "200",
+      "240",
+      "360"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 95,
+    "question": "In which projection is the object placed between the observer and the plane?",
+    "options": [
+      "First angle",
+      "Third angle",
+      "Isometric",
+      "Oblique"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 96,
+    "question": "What is the dimension shown?",
+    "options": [
+      "Center line distance",
+      "Bore diameter",
+      "Overall length",
+      "Thread depth"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)",
+    "needsImage": true
+  },
+  {
+    "id": 97,
+    "question": "What does this drawing symbol represent?",
+    "options": [
+      "Surface finish",
+      "Weld symbol",
+      "Datum feature",
+      "Dimension origin"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 98,
+    "question": "What type of line indicates hidden features?",
+    "options": [
+      "Solid line",
+      "Dashed line",
+      "Center line",
+      "Phantom line"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 99,
+    "question": "What scale is used when 1/4\" on paper equals 1' on the part?",
+    "options": [
+      "1:4",
+      "1:12",
+      "1:24",
+      "1:48"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "Block 1 Review",
+    "source": "Block 1 – Exam Review (Mar 2025)"
+  },
+  {
+    "id": 100,
+    "question": "Which of the following handle colors indicates aviation snips intended for right cuts?",
+    "options": [
+      "Red",
+      "Blue",
+      "Yellow",
+      "Green"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "CUTTING TOOLS AND SNIPS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 101,
+    "question": "Which of the following handle colors indicates aviation snips intended for left cuts?",
+    "options": [
+      "Red",
+      "Blue",
+      "Yellow",
+      "Green"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "CUTTING TOOLS AND SNIPS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 102,
+    "question": "Which of the following handle colors indicates aviation snips intended for straight cuts?",
+    "options": [
+      "Yellow",
+      "Green",
+      "Red",
+      "Blue"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "CUTTING TOOLS AND SNIPS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 103,
+    "question": "Typically, what is the thickest sheet metal (cold rolled steel) gauge that metal/tin snips are designed to cut?",
+    "options": [
+      "14 gauge",
+      "18 gauge",
+      "20 gauge",
+      "24 gauge"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "CUTTING TOOLS AND SNIPS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 104,
+    "question": "What makes it possible for smaller Aviation Snips to be capable of cutting the same maximum thickness sheet metal as larger Tinner Snips?",
+    "options": [
+      "Hardened steel cutting edges provide a more aggressive cut",
+      "Serrated cutting edges provide a more aggressive cut",
+      "Two pivot points provide greater leverage",
+      "All of the above"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "CUTTING TOOLS AND SNIPS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 105,
+    "question": "How are Tinner Snips sized?",
+    "options": [
+      "The maximum capable cutting thickness",
+      "The length from the pivot point to the end of the handle",
+      "The overall length of the tool",
+      "The length from the pivot point to the end of the cutting jaw"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "CUTTING TOOLS AND SNIPS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 106,
+    "question": "What is the typical maximum steel thickness that can be cut with a Hand Plate Shear?",
+    "options": [
+      "12.7mm or 1/2\"",
+      "6mm or 1/4\"",
+      "9.5mm or 3/8\"",
+      "4.7mm or 3/16\""
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "CUTTING TOOLS AND SNIPS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 107,
+    "question": "Thread files are designed to aid in the repair of damaged threads. How many different pitches can be found on one thread file?",
+    "options": [
+      "8",
+      "2",
+      "4",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "CUTTING TOOLS AND SNIPS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 108,
+    "question": "How are vertical band saw blades tracked?",
+    "options": [
+      "Tracking is adjusted by adjusting the tension on the idler wheel",
+      "Tracking is adjusted by adjusting the tilt of the idler wheel",
+      "Tracking is adjusted by adjusting the back up bearing",
+      "Tracking is adjusted by adjusting the band guides"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 109,
+    "question": "During the installation of a band saw blade, it is noticed that the teeth are going in the wrong direction. What should be done to change the direction?",
+    "options": [
+      "The band saw blade needs to be turned inside out",
+      "Make a new blade with the teeth going in the correct direction",
+      "Reverse the tensioning wheel",
+      "The blade should be cut and re-welded in the correct direction"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 110,
+    "question": "When removing the brittleness from a band saw blade weld, what color should the metal be when heated?",
+    "options": [
+      "Bright Orange",
+      "Bright Red",
+      "Dull Red",
+      "Straw"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 111,
+    "question": "How is the brittleness of a recently welded band saw blade removed?",
+    "options": [
+      "The weld and immediate area should be quenched",
+      "The weld and immediate area should be annealed",
+      "The weld and immediate area should be carburized",
+      "The weld and immediate area should be tempered"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 112,
+    "question": "When preparing the two ends of a band saw blade for welding, how should they be ground?",
+    "options": [
+      "The ends should be placed in a vise and ground square with an angle grinder",
+      "Each end should be ground individually on a pedestal grinder",
+      "The finished weld should be ground, not the ends",
+      "Place the two ends together with the teeth on opposite sides and grind square together on a pedestal grinder"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 113,
+    "question": "To maintain the appropriate thickness of a band saw blade, what must be done to the blade after the welding process?",
+    "options": [
+      "The weld should be hammered flush",
+      "The weld should be compressed in a vise",
+      "The weld thickness is not an issue",
+      "The weld should be ground flush"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 114,
+    "question": "What best describes the procedure for making a Bandsaw Blade?",
+    "options": [
+      "Select blade → Grind ends square → Weld → Anneal → Grind weld",
+      "Select blade → Cut to length → Weld → Anneal → Grind weld",
+      "Select blade → Cut to length → Grind ends to bevel → Weld → Anneal → Grind weld",
+      "Select blade → Cut to length → Grind ends square → Weld → Anneal → Grind weld"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 115,
+    "question": "A band saw blade is installed on 24\" pulleys with a center-to-center distance of 48\". What is the length of the blade?",
+    "options": [
+      "133.7\"",
+      "120\"",
+      "246.7\"",
+      "171.4\""
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 116,
+    "question": "What would cause a newly made band saw blade to break at the weld during its first use?",
+    "options": [
+      "The blade was installed backwards",
+      "The weld was not annealed or not annealed properly",
+      "Too large of a pulley diameter for the saw blade width",
+      "The blade was not hardened after welding"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 117,
+    "question": "What best describes the \"side clearance\" dimension of a band saw blade?",
+    "options": [
+      "It is the width of the blade from one offset tooth to the next",
+      "It is the thickness of the material behind/supporting the \"set\" of the blade",
+      "It is the dimensional difference between the blade \"set\" and the \"gage\"",
+      "It is the dimension clearance between the blade and the cut"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 118,
+    "question": "What best describes the \"gage\" of a band saw blade?",
+    "options": [
+      "It is the width of the blade from one offset tooth to the next",
+      "The gage is the thickness of the cut produced by the saw",
+      "The gage is the thickness of the material behind/supporting the \"set\" of the blade",
+      "It is the dimensional difference between the blade \"set\" and the \"gage\""
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 119,
+    "question": "What best describes the \"set\" dimension of a band saw blade?",
+    "options": [
+      "It is the thickness of the material behind/supporting the \"set\" of the blade",
+      "It is the width of the blade from one offset tooth to the next",
+      "It is the number of teeth per inch",
+      "It is the dimensional difference between the blade \"set\" and the \"gage\""
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 120,
+    "question": "A machinist is required to cut tubing on a band saw. Which blade set would be most appropriate?",
+    "options": [
+      "Raker set",
+      "Flare set",
+      "Wavy set",
+      "Straight/Alternate set"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 121,
+    "question": "What is the typical clearance between a band saw blade guide bearing and the blade?",
+    "options": [
+      "Zero clearance",
+      "0.005\" - 0.007\"",
+      "0.002\" - 0.004\"",
+      "0.001\" - 0.002\""
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "BAND SAWS AND BLADES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 122,
+    "question": "Which of the following should be done before mounting any grinding wheel?",
+    "options": [
+      "Verify that the wheel is rated for the grinder RPM or greater",
+      "Verify that the wheel passes the \"Ring\" test",
+      "Verify that the blotter paper is on both sides of the wheel",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "GRINDING WHEELS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 123,
+    "question": "What does grinding wheel grade refer to?",
+    "options": [
+      "The bonding strength of the wheel",
+      "The sharpness of the abrasives in the wheel",
+      "Abrasive density",
+      "Work application (hobby to industrial)"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "GRINDING WHEELS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 124,
+    "question": "Which grinding wheel characteristic can lead to wheel glazing?",
+    "options": [
+      "Hard grinding wheels are more susceptible to glazing",
+      "Grinding wheels with very open structure are more susceptible to glazing",
+      "Grinding wheels with denser structure are more susceptible to glazing",
+      "Soft grinding wheels are more susceptible to glazing"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "GRINDING WHEELS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 125,
+    "question": "What best describes the purpose of a Grinding Wheel \"Ring\" Test?",
+    "options": [
+      "Test the wheel for balance",
+      "Test the wheel for abrasive grit level",
+      "Test the wheel for ovality",
+      "Test the wheel for cracks or structural damage"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "GRINDING WHEELS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 126,
+    "question": "What best describes the purpose of the blotters on each side of a grinding wheel?",
+    "options": [
+      "Provide cushion from the clamping forces of the flanges and offer identifying information",
+      "Provide identifying information and eliminate wheel vibration",
+      "Provide cushion from clamping forces and eliminate wheel chatter",
+      "Provide identifying information and eliminate wheel chatter"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "GRINDING WHEELS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 127,
+    "question": "In general, what type of grinding wheel should be employed with softer metals?",
+    "options": [
+      "Fine grain size",
+      "Very close structure",
+      "A harder wheel",
+      "The softer the wheel the better"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "GRINDING WHEELS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 128,
+    "question": "What is the purpose of \"dressing\" a grinding wheel?",
+    "options": [
+      "Remove material from the gaps between the abrasive grains",
+      "Fill the gaps between the abrasive grains",
+      "Soften the bond of the wheel",
+      "Remove old dull abrasive grains and expose fresh sharp ones"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "GRINDING WHEELS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 129,
+    "question": "What should the grinding wheel be tapped with for the \"Ring\" test?",
+    "options": [
+      "Non-metallic material such as a screwdriver handle",
+      "Small diameter brass rod",
+      "Small diameter steel rod",
+      "None of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "GRINDING WHEELS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 130,
+    "question": "How should the grinding wheel be secured for the \"Ring\" test?",
+    "options": [
+      "The grinding wheel should be held by a finger through the center hole",
+      "The grinding wheel should be placed in the spindle but not tightened",
+      "The grinding wheel should be placed in the spindle and tightened appropriately",
+      "The grinding wheel should be placed in the spindle and gently secured without blotter paper"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "GRINDING WHEELS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 131,
+    "question": "What is the maximum gap allowed between the work rest and grinding wheel on a pedestal grinder?",
+    "options": [
+      "1/16\" or 2mm",
+      "5/16\" or 8mm",
+      "1/8\" or 3mm",
+      "3/16\" or 5mm"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "GRINDING WHEELS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 132,
+    "question": "Pedestal/Bench grinders typically have two different grit grinding wheels mounted. Which two grits are most commonly found?",
+    "options": [
+      "46 and 60 grit",
+      "30 and 46 grit",
+      "60 and 100 grit",
+      "10 and 16 grit"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "GRINDING WHEELS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 133,
+    "question": "Which shank styles are twist drills found in?",
+    "options": [
+      "Straight",
+      "Tapered",
+      "Threaded",
+      "Both A and B",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "DRILLS AND DRILL PRESSES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 134,
+    "question": "What is the dimension taper of a Morse Taper?",
+    "options": [
+      "1/2\" per foot",
+      "5/8\" per foot",
+      "1/8\" per foot",
+      "7/8\" per foot"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "DRILLS AND DRILL PRESSES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 135,
+    "question": "Most straight shank twist drills are friction driven. What manufacturing modification can change it to a positive drive?",
+    "options": [
+      "A mounting thread can be added to the non-cutting end and secured in a collet",
+      "The bit can be mounted in a collet adapter",
+      "A tang can be added to the non-cutting end and secured in a Morse taper adapter",
+      "A mounting thread can be added to the non-cutting end and secured in a Morse taper adapter"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "DRILLS AND DRILL PRESSES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 136,
+    "question": "Which drill helix angle is considered standard/general purpose?",
+    "options": [
+      "40°",
+      "12°",
+      "118°",
+      "30°"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "DRILLS AND DRILL PRESSES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 137,
+    "question": "Which drill helix angle would be best for drilling brass and extracting chips from the hole?",
+    "options": [
+      "High helix (40°)",
+      "Standard helix (30°)",
+      "Low helix (12°)",
+      "Straight fluted (0°)"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "DRILLS AND DRILL PRESSES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 138,
+    "question": "An industrial mechanic is preparing to drill holes in concrete for anchors. Which drill would be used?",
+    "options": [
+      "Cordless impact drill",
+      "Hammer drill",
+      "Corded impact drill",
+      "Concussion duty drill"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "DRILLS AND DRILL PRESSES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 139,
+    "question": "Which drill press is typically floor mounted and designed for larger holes but the spindle location is not adjustable?",
+    "options": [
+      "Magnetic base drill press",
+      "Radial arm drill press",
+      "Upright drill press",
+      "Sensitive drill press"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "DRILLS AND DRILL PRESSES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 140,
+    "question": "Which drill press is typically floor mounted and designed for smaller holes and light-duty applications?",
+    "options": [
+      "Radial arm drill press",
+      "Sensitive drill press",
+      "Upright drill press",
+      "Magnetic base drill press"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "DRILLS AND DRILL PRESSES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 141,
+    "question": "Which drill press is designed to be mounted directly to the steel workpiece it is drilling?",
+    "options": [
+      "Magnetic base drill press",
+      "Upright drill press",
+      "Sensitive drill press",
+      "Radial arm drill press"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "DRILLS AND DRILL PRESSES",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 142,
+    "question": "Which Hand Tap would cut the most complete threads in a blind hole?",
+    "options": [
+      "Bottoming Tap",
+      "Tapered Tap",
+      "Recess Tap",
+      "Plug Tap"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "TAPS, THREADS, AND REAMERS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 143,
+    "question": "How many threads are typically tapered on a Taper Tap?",
+    "options": [
+      "3 to 5 threads",
+      "1 to 1.5 threads",
+      "All threads",
+      "7 to 10 threads"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "TAPS, THREADS, AND REAMERS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 144,
+    "question": "How many threads are typically tapered on a Bottoming Tap?",
+    "options": [
+      "7 to 10 threads",
+      "1 to 1.5 threads",
+      "3 to 5 threads",
+      "All threads"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "TAPS, THREADS, AND REAMERS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 145,
+    "question": "Which Machine/Power Tap directs the chips ahead of the cut?",
+    "options": [
+      "Recess Tap",
+      "Spiral Point Tap",
+      "Roll/Form Tap",
+      "Spiral Flute Tap"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "TAPS, THREADS, AND REAMERS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 146,
+    "question": "Which file cut is best for removing large amounts of material on metals such as steel?",
+    "options": [
+      "Double Cut",
+      "Curved Tooth",
+      "Single Cut",
+      "Rasp"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "FILES AND FILE USAGE",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 147,
+    "question": "Which file cut is best for Draw Filing?",
+    "options": [
+      "Double Cut",
+      "Smooth Cut",
+      "Single Cut",
+      "Curved Tooth"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "FILES AND FILE USAGE",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 148,
+    "question": "How are metal files cleaned?",
+    "options": [
+      "File softer material like wood or chalk",
+      "Tap files on a hard surface",
+      "File in reverse (opposite direction of cut)",
+      "Scrubbed with a file card"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "FILES AND FILE USAGE",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 149,
+    "question": "When working from an extension ladder, at what height should a mechanic use a safety harness with a lanyard?",
+    "options": [
+      "When working 3 feet or higher",
+      "When working 6 feet or higher",
+      "When working 10 feet or higher",
+      "When working 12 feet or higher"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "SAFETY AND MISCELLANEOUS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 150,
+    "question": "What is the minimum recommended distance between explosive activated anchors in concrete?",
+    "options": [
+      "1.5 inches",
+      "2 inches",
+      "3 inches",
+      "4 inches"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "SAFETY AND MISCELLANEOUS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 151,
+    "question": "When using an explosive actuated tool, the strength of the cartridge is identified by which of the following?",
+    "options": [
+      "Power load number",
+      "Color code only",
+      "Number of embossed lines on the cap",
+      "Power load letter only"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "SAFETY AND MISCELLANEOUS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 152,
+    "question": "What is the primary advantage of employing a two-start thread in workshop bench vises?",
+    "options": [
+      "Increased jaw movement per handle revolution",
+      "Low cost production",
+      "Smoother jaw travel",
+      "Increased strength"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "SAFETY AND MISCELLANEOUS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 153,
+    "question": "What would a torque wrench be set to given that 4000 lbs of torque are required and two 4:1 Torque Multipliers are being used?",
+    "options": [
+      "125 lbs",
+      "250 lbs",
+      "500 lbs",
+      "1000 lbs"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "SAFETY AND MISCELLANEOUS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 154,
+    "question": "When cutting material with a band saw, what is the minimum number of teeth that should be in contact with the workpiece?",
+    "options": [
+      "Two",
+      "Three",
+      "One",
+      "Four"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "SAFETY AND MISCELLANEOUS",
+    "source": "Test Maureci 1 – Tools & Equipment"
+  },
+  {
+    "id": 155,
+    "question": "When using a Chain Sling in a Choker Hitch, how much should the sling be de- rated (Load Capacity Reduced) by?",
+    "options": [
+      "20%",
+      "30%",
+      "50%",
+      "15%"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 156,
+    "question": "What is the safety factor when rigging to lift/transport workers?",
+    "options": [
+      "5:1",
+      "10:1",
+      "20:1",
+      "3:1"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 157,
+    "question": "Given a load weight of 1000 lbs and a sling arrangement where Height is 8' and Length is 10' with two sling legs, what would the sling leg tension be?",
+    "options": [
+      "625 lbs",
+      "1250 lbs",
+      "800 lbs",
+      "400 lbs"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 158,
+    "question": "What type of Sling Configuration is shown in the image?",
+    "options": [
+      "Bridle Hitch",
+      "Choker Hitch",
+      "Nest Hitch",
+      "Basket Hitch"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)",
+    "needsImage": true
+  },
+  {
+    "id": 159,
+    "question": "What device allows for adjustment of chain sling lengths to aid in positioning the lifting hook over the center of gravity?",
+    "options": [
+      "Spreader bar",
+      "Lifting eye",
+      "Bridle",
+      "Load leveler"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 160,
+    "question": "When using Chain Slings in a Basket Hitch Application, at what D/d Ratio should the chain be de-rated (Load Capacity Reduced)?",
+    "options": [
+      "Below 6",
+      "Below 5",
+      "Below 10",
+      "Below 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 161,
+    "question": "How many broken wires in one strand in one rope lay of a running wire rope before it should be replaced?",
+    "options": [
+      "2 or more",
+      "6 or more",
+      "3 or more",
+      "None offered here"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 162,
+    "question": "What would be the Safe Working Load (SWL) for a Wire Rope with a ¾\" Diameter?",
+    "options": [
+      "9 tons",
+      "4500 lbs",
+      "9000 lbs",
+      "3 tons"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 163,
+    "question": "In Canada, at what temperature must Fibre Core Wire Rope Slings not be used?",
+    "options": [
+      "100°C (212°F) or higher",
+      "148°C (299°F) or higher",
+      "38°C (100°F) or higher",
+      "120°C (248°F) or higher"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 164,
+    "question": "A chain sling tag identifies that the sling reach is 5'6\". What would be the maximum usable stretched reach?",
+    "options": [
+      "5'8\"",
+      "5'8½\"",
+      "5'10\"",
+      "5'9\""
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 165,
+    "question": "Which of the following Fiber Rope Knots/Bends/Hitches is employed to connect two fiber ropes with different diameters?",
+    "options": [
+      "Sheet Bend",
+      "Clove Hitch",
+      "Square/Reef Knot",
+      "Half Hitch"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 166,
+    "question": "What would the mechanical advantage of a rope block with multiple sheaves be?",
+    "options": [
+      "3:1 Advantage",
+      "4:1 Advantage",
+      "5:1 Advantage",
+      "8:1 Advantage"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)",
+    "needsImage": true
+  },
+  {
+    "id": 167,
+    "question": "Which of the following best describes the Fiber Rope Knot shown?",
+    "options": [
+      "Bowline on a Bight",
+      "Halter Hitch",
+      "Running Bowline",
+      "Timber Hitch"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)",
+    "needsImage": true
+  },
+  {
+    "id": 168,
+    "question": "A 4600kg load requires lifting. Which wire rope diameter would be the minimum required for a 5:1 safety factor?",
+    "options": [
+      "34mm",
+      "32mm",
+      "22mm",
+      "26mm"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 169,
+    "question": "What is the best method to prevent a turnbuckle from rotating after it has been set?",
+    "options": [
+      "Apply thread locking compound",
+      "Install a jam nut",
+      "Wire it into position",
+      "Weld it in place"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "RIGGING AND HOISTING",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 170,
+    "question": "Which of the following Anti-Friction Bearing clearance codes would identify the smallest internal clearance?",
+    "options": [
+      "CX",
+      "C4",
+      "C2",
+      "C3"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "BEARINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 171,
+    "question": "A bearing code of 22305 identifies which bearing type?",
+    "options": [
+      "Cylindrical Roller Thrust Bearing",
+      "Four-Point Contact Ball Bearing",
+      "Spherical Roller Bearing",
+      "CARB Roller Bearing"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "BEARINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 172,
+    "question": "A bearing code of 1305 identifies which bearing type?",
+    "options": [
+      "Angular Contact Ball Bearing",
+      "Self-Aligning Ball Bearing",
+      "Angular Contact Ball Bearing",
+      "Thrust Ball Bearing"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "BEARINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 173,
+    "question": "Which bearing code suffix represents a bearing seal?",
+    "options": [
+      "P",
+      "NU",
+      "RS",
+      "Z"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "BEARINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 174,
+    "question": "Shortly after installation and start-up, a Deep Groove Ball bearing is overheating and shows signs of wear on the raceways and rolling elements. What is the most probable cause?",
+    "options": [
+      "None offered here",
+      "Bearing fit too tight",
+      "Bearing fit too loose",
+      "Bearing is fine - just \"running in\""
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "BEARINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 175,
+    "question": "A Tapered Roller Bearing Cup installed in a blind bore needs to be removed with no access for a puller. What can be done to aid in removal?",
+    "options": [
+      "Apply a weld to the cup race",
+      "Use a pneumatic hammer on the outside of the housing",
+      "Employ a Lady Foot Pry Bar",
+      "Cool the housing"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "BEARINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 176,
+    "question": "What is the preferred method for heating bearings during installation?",
+    "options": [
+      "Induction heating",
+      "Oven heating",
+      "Oil bath heating",
+      "Infrared heating"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "BEARINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 177,
+    "question": "What is the general maximum temperature bearings should be heated to during installation?",
+    "options": [
+      "100°C (212°F)",
+      "121°C (250°F)",
+      "150°C (302°F)",
+      "80°C (176°F)"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "BEARINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 178,
+    "question": "Why should bearings not be heated with an open flame?",
+    "options": [
+      "Uneven heating can cause deformation",
+      "Material properties can be altered",
+      "Safety risks are significant",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "BEARINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 179,
+    "question": "What is the recommended temperature difference when heating a bearing above the shaft temperature?",
+    "options": [
+      "40-50°C",
+      "80-90°C",
+      "100-120°C",
+      "20-30°C"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "BEARINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 180,
+    "question": "Which bearing type generates no axial thrust?",
+    "options": [
+      "Helical gear",
+      "Herringbone gear",
+      "Worm gear",
+      "Hypoid gear"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "BEARINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 181,
+    "question": "A V-Belt with a code B64 would have what outside circumference?",
+    "options": [
+      "66\"",
+      "62\"",
+      "64\"",
+      "65\""
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 182,
+    "question": "Given a Roller Chain Code of #40, what would the chain pitch be?",
+    "options": [
+      "1/2\"",
+      "4\"",
+      "1/8\"",
+      "1/4\""
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 183,
+    "question": "The slotted mounting holes on the frame of a trough conveyor idler roller are employed for what purpose?",
+    "options": [
+      "None offered here",
+      "Adjust the belt trough profile",
+      "Adjust tension on the belt",
+      "Adjust belt tracking"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 184,
+    "question": "Given a V Belt Idler configuration on the inside of a belt, which Idler sheave should be employed?",
+    "options": [
+      "Knurled Pulley",
+      "Grooved Pulley",
+      "Slotted Pulley",
+      "Flat Pulley"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 185,
+    "question": "Which of the following couplings do not require lubrication during operation?",
+    "options": [
+      "Steel grid couplings",
+      "Spider couplings",
+      "Gear couplings",
+      "Roller chain couplings"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 186,
+    "question": "Where are belt conveyor impact idlers typically employed?",
+    "options": [
+      "Immediately before the first carrying idler",
+      "Immediately before the first carrying and after the last carrying idler",
+      "Where the conveyed material is loaded onto the belt",
+      "Immediately after the last carrying idler"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 187,
+    "question": "Where should a V Belt Kiss (Contact) Idler be located along the taut (tight) side of the belt span?",
+    "options": [
+      "As far from the smaller drive pulley as possible",
+      "As far from the larger driven pulley as possible",
+      "As close to the smaller drive pulley as possible",
+      "As close to the larger driven pulley as possible"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 188,
+    "question": "Which roller chain would be best in a location with high load where lubrication is not practical?",
+    "options": [
+      "O-Ring Chain",
+      "Synthetic chain",
+      "Pre-lubricated chain",
+      "Silent chain"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 189,
+    "question": "Where is a chain conveyor typically tensioned?",
+    "options": [
+      "Take-up unit/sprocket",
+      "\"S\" Sprocket",
+      "Head/Drive sprocket",
+      "Tail sprocket"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 190,
+    "question": "What is the recommended transition distance for belts troughing to 35°?",
+    "options": [
+      "Minimum of 2 times the belt width",
+      "Minimum of 2.5 times the belt width",
+      "Minimum of 3 times the belt width",
+      "Minimum of 5 times the belt width"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 191,
+    "question": "Backside or outside idlers on a v-belt drive must be what diameter?",
+    "options": [
+      "Smaller than the driver sheave",
+      "At least 2 times the driver sheave diameter",
+      "The same as the driver sheave diameter",
+      "At least 1.5 times the driver sheave diameter"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 192,
+    "question": "After setting V-belt tension with a mechanical tension tester, when should the tension be rechecked?",
+    "options": [
+      "1 to 2 weeks afterwards",
+      "2 to 3 weeks afterwards",
+      "24 to 48 hours afterwards",
+      "1 to 2 hours afterwards"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 193,
+    "question": "Which type of Screw Conveyor Trough would be best for efficiency on an Incline application?",
+    "options": [
+      "Square Trough",
+      "Flare Trough",
+      "U Trough",
+      "Tubular Trough"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 194,
+    "question": "Which type of Screw Conveyor Flight would be best for efficiency on an Incline application?",
+    "options": [
+      "Slotted Flight",
+      "Mixing Flight",
+      "Standard Solid Auger Flight",
+      "Paddle Flight"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 195,
+    "question": "What is the main wear point in a low pressure/dilute phase conveyor system?",
+    "options": [
+      "Cyclone",
+      "Gate/Feeder",
+      "Hoppers",
+      "Pipe elbow"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "BELTS, CHAINS, AND CONVEYORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 196,
+    "question": "What is the purpose of employing both internal and external pilots on a counterbalance valve?",
+    "options": [
+      "It acts as a backup in case the first pilot line fails",
+      "It doubles the speed of the actuator",
+      "It allows the system to operate without a tank",
+      "It provides smooth control during descent while allowing for maximum force during the work cycle"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 197,
+    "question": "Which hydraulic valve center would allow for rapid cylinder extension when in the center position?",
+    "options": [
+      "Tandem center",
+      "Reflexive center",
+      "Regen or Regeneration center",
+      "Closed center"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 198,
+    "question": "What does the symbol for an FRL (Filter, Regulator, Lubricator) unit look like?",
+    "options": [
+      "Reduced pressure valve symbol",
+      "Vacuum valve symbol",
+      "Precision pressure regulator symbol",
+      "FRL unit symbol"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 199,
+    "question": "Which hydraulic component symbol represents a Counterbalance Valve with Internal Pilot?",
+    "options": [
+      "Counterbalance Valve with External Pilot",
+      "Sequence Valve with Internal Pilot",
+      "Counterbalance Valve with Internal Pilot",
+      "Pressure Reducing Valve with External Pilot"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 200,
+    "question": "Which of the following best describes a common application of a 4/2 (4 way, 2 position) pneumatic valve?",
+    "options": [
+      "Allows cylinder to be stopped mid-stroke",
+      "Best applied to a single acting pneumatic cylinder",
+      "None shown here",
+      "Can be used for extension and retraction of double acting pneumatic cylinders"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 201,
+    "question": "An externally piloted counterbalance valve on a vertically mounted cylinder has its pilot line kinked and stopped all pressure. What will happen?",
+    "options": [
+      "The valve will allow the load to drop no matter the pressure",
+      "The valve will operate unpredictably",
+      "The valve will allow the load to drop but not raise",
+      "The valve will stop all flow and hold the load/cylinder position"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 202,
+    "question": "What force would a cylinder produce with a 12\" piston diameter, 2\" rod diameter, and 100 psi applied to the rod end?",
+    "options": [
+      "11304 lbs of force",
+      "45216 lbs of force",
+      "10990 lbs of force",
+      "10676 lbs of force"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 203,
+    "question": "What force would a cylinder produce with a 10\" piston diameter, 2\" rod diameter, and 120 psi applied to the cap end?",
+    "options": [
+      "37680 lbs of force",
+      "11420 lbs of force",
+      "9420 lbs of force",
+      "4710 lbs of force"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 204,
+    "question": "Which symbol represents a single acting cylinder with spring retract?",
+    "options": [
+      "Single acting cylinder spring extend",
+      "Single acting cylinder spring retract",
+      "Single acting cylinder",
+      "Single acting cylinder with cushion in the extend stroke"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 205,
+    "question": "What does the symbol for a hydraulic accumulator look like?",
+    "options": [
+      "Mixing tank",
+      "Accumulator",
+      "Reservoir",
+      "Receiver"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 206,
+    "question": "Which symbol represents a hydraulic pump?",
+    "options": [
+      "Semi-rotary actuators",
+      "Hydraulic motor",
+      "Hydraulic pump",
+      "Rotary coupling"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 207,
+    "question": "What will happen when a horizontally mounted pneumatic cylinder connected to a pressure center 5/3 directional control valve is put into the center position?",
+    "options": [
+      "None shown here",
+      "The cylinder will extend fully",
+      "The cylinder will retract fully",
+      "The cylinder will stop all motion"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 208,
+    "question": "What would happen if the flow regulating valve (in the meter out configuration) on the cap end of a cylinder is turned clockwise?",
+    "options": [
+      "The cylinder will extend faster",
+      "The cylinder will retract faster",
+      "The cylinder will extend slower",
+      "The cylinder will retract slower"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 209,
+    "question": "A hydraulic cylinder supports a vertical load. When the control valve is in the center position, the cylinder slowly drifts completely down. What is the most likely cause?",
+    "options": [
+      "Piston rod seal leaking",
+      "Leaking control valve",
+      "Piston seal leaking",
+      "Scored cylinder bore"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "HYDRAULICS AND PNEUMATICS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 210,
+    "question": "Which is the primary method for cooling dry screw compressors?",
+    "options": [
+      "Water Jacket",
+      "Oil Spray",
+      "Air flow",
+      "Oil jacket"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 211,
+    "question": "During a pump packing replacement, grooves are noticed on the pump shaft sleeve. What course of action is recommended?",
+    "options": [
+      "Tighten the gland follower more after packing replacement",
+      "Do not tighten the gland follower as much after packing replacement",
+      "Replace the pump shaft sleeve with a new or refurbished sleeve",
+      "None offered here"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 212,
+    "question": "What would be the most likely impact on a tank discharge pump if an oil tank vent is seized closed?",
+    "options": [
+      "The pump would operate normally",
+      "The pump would not be able to pump at all",
+      "The pump may suffer from aeration",
+      "The pump may suffer from cavitation"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 213,
+    "question": "In an environment with a lot of fibrous airborne material, which fan blading type would work best?",
+    "options": [
+      "Radial back plate wheel",
+      "Forward plane",
+      "Backward inclined air foil",
+      "Backward open wheel"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 214,
+    "question": "A twin screw compressor inlet port has a vacuum gage reading slightly higher than normal. What is the most probable cause?",
+    "options": [
+      "The oil separator is malfunctioning",
+      "The inlet port is plugged",
+      "The discharge port is blocked",
+      "The inlet filter is contaminated and requires replacement"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 215,
+    "question": "A centrifugal pump was making a rattling noise with pitting on the pressure side of the vanes. What is the most likely cause?",
+    "options": [
+      "Cavitation due to suction fluid recirculation",
+      "Cavitation due to impeller tips passing too close to the cutwater",
+      "Cavitation due to an inlet restriction",
+      "Cavitation due to discharge fluid recirculation"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 216,
+    "question": "What best describes \"Cavitation\" in a centrifugal pump?",
+    "options": [
+      "Admittance of air bubbles into the suction zone followed by compression",
+      "None offered here",
+      "Generation of vapor bubbles in the low pressure zone followed by collapse in the high pressure zone",
+      "Production and collapse of vapor bubbles in the low pressure zone only"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 217,
+    "question": "When a pump is lower than the fluid being pumped, the distance from the fluid surface to the center of the pump inlet is known as what?",
+    "options": [
+      "Total static lift",
+      "Static suction lift",
+      "Total suction head",
+      "Static suction head"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 218,
+    "question": "What is the most probable cause of oil leaking from the intake filter of an oil injected twin screw compressor after shut down?",
+    "options": [
+      "The oil separator minimum pressure valve is stuck closed",
+      "Air intake valve is stuck open",
+      "The \"oil stop\" valve is either stuck open or not sealing",
+      "The thermostatic bypass valve is leaking"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 219,
+    "question": "Which compressor compresses air by restricting it to a small volume and produces a non-pulsating supply?",
+    "options": [
+      "Reciprocating piston",
+      "Wet screw",
+      "Diaphragm",
+      "Dynamic centrifugal"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 220,
+    "question": "What type of braking system offers the greatest braking force?",
+    "options": [
+      "Pneumatic",
+      "Electro-magnetic",
+      "Manual levers",
+      "Hydraulic"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 221,
+    "question": "What is the most probable cause of a fusible plug opening on a fluid coupling?",
+    "options": [
+      "Insufficient vortex",
+      "Lack of driven load",
+      "Excessive load",
+      "Start stop operation"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 222,
+    "question": "Along with air flow, fans can generate static electricity. What is the most likely consequence if not properly addressed?",
+    "options": [
+      "Motor winding damage",
+      "Fan blade erosion",
+      "Bearing damage",
+      "Motor rotor damage"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 223,
+    "question": "Static electricity generated by flowing air in a fan system can be damaging to which component if not mitigated?",
+    "options": [
+      "Duct joints",
+      "Fan blades",
+      "Fan bearings",
+      "Fan motor rotor"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 224,
+    "question": "An axial flow fan is discharging 1800 fpm out of a 24\" diameter duct. What is the minimum duct discharge length to generate laminar flow?",
+    "options": [
+      "60\"",
+      "120\"",
+      "72\"",
+      "90\""
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "PUMPS, COMPRESSORS, AND FANS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 225,
+    "question": "Which machine key is shown?",
+    "options": [
+      "Flat",
+      "Gib Head",
+      "Pratt and Whitney",
+      "Woodruff"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "MACHINE KEYS AND COUPLINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)",
+    "needsImage": true
+  },
+  {
+    "id": 226,
+    "question": "Which machine key is shown?",
+    "options": [
+      "Woodruff",
+      "Pratt and Whitney",
+      "Gib Head",
+      "Flat"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "MACHINE KEYS AND COUPLINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)",
+    "needsImage": true
+  },
+  {
+    "id": 227,
+    "question": "The width of a Woodruff keyway on a shaft measures 0.3125\". Which key code could fit this?",
+    "options": [
+      "1214",
+      "1614",
+      "514",
+      "1008"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "MACHINE KEYS AND COUPLINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 228,
+    "question": "In case of insulation failure on a motor, which coupling would best isolate a reduction unit from potential electrical flow damage?",
+    "options": [
+      "Steel grid coupling",
+      "Splined rubber coupling",
+      "Sleeve coupling",
+      "Roller chain coupling"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "MACHINE KEYS AND COUPLINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 229,
+    "question": "Which of the following is not a type of positive contact clutch?",
+    "options": [
+      "Multiple tooth clutch",
+      "Square jaw clutch",
+      "Spiral jaw clutch",
+      "Hysteresis clutch"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "MACHINE KEYS AND COUPLINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 230,
+    "question": "What is the key disadvantage of cone clutches?",
+    "options": [
+      "Inclination to grab causing shock loading",
+      "Intricate design requires frequent maintenance",
+      "Low torque transfer",
+      "High axial force requirement for engagement"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "MACHINE KEYS AND COUPLINGS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 231,
+    "question": "Which Steel Carbon content is not able to be through hardened?",
+    "options": [
+      "0.50%",
+      "0.25%",
+      "0.75%",
+      "0.35%"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "METALLURGY AND MATERIALS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 232,
+    "question": "Carbon steel with a carbon content of 0.60% would be referred to as what?",
+    "options": [
+      "Low-Carbon Steel",
+      "Medium-Carbon Steel",
+      "Stainless Steel",
+      "High-Carbon Steel"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "METALLURGY AND MATERIALS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 233,
+    "question": "What are the three main categories of Carbon Steel?",
+    "options": [
+      "Low, Medium, High",
+      "Soft, Medium, Hard",
+      "Mild, Medium, Hard",
+      "Ductile, Machinable, Weldable"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "METALLURGY AND MATERIALS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 234,
+    "question": "What is the carbon range for Medium-Carbon Steel?",
+    "options": [
+      "0.05% to 0.30%",
+      "0.30% to 0.60%",
+      "0.60% to 1.7%",
+      "0.10% to 0.40%"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "METALLURGY AND MATERIALS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 235,
+    "question": "The direction of vibration indicated as \"C\" in the diagram is referred to as what?",
+    "options": [
+      "Axial",
+      "Horizontal",
+      "Vertical",
+      "Radial"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "VIBRATION ANALYSIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)",
+    "needsImage": true
+  },
+  {
+    "id": 236,
+    "question": "Which vibration transducers are self-powered and designed for high accuracy high frequency readings?",
+    "options": [
+      "Acceleration transducer (accelerometer)",
+      "Vibration pencil",
+      "Velocity transducer",
+      "Displacement transducer"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "VIBRATION ANALYSIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 237,
+    "question": "A strobe light is set to 1200 cpm and a rotating shaft appears still but also appears to have 4 keyways when there is only 1. What is the rpm of the shaft?",
+    "options": [
+      "800 rpm",
+      "200 rpm",
+      "300 rpm",
+      "4800 rpm"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "VIBRATION ANALYSIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 238,
+    "question": "What vibration frequency would be encountered with a fan rotating at 1000 RPM that has contamination buildup on a blade?",
+    "options": [
+      "1000 CPM",
+      "6000 hz",
+      "1200 CPM",
+      "12000 hz"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "VIBRATION ANALYSIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 239,
+    "question": "A large fan starts and shakes violently as it increases speed, then the shaking ceases at full speed. What is the most likely cause?",
+    "options": [
+      "Critical speed resonance",
+      "Imbalance in fan blading",
+      "One fan blade bent",
+      "Impact turbulence from low inlet air flow"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "VIBRATION ANALYSIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 240,
+    "question": "What happens when equipment RPM matches the Natural Frequency of the equipment?",
+    "options": [
+      "A low humming sound",
+      "Vibration caused by Resonance",
+      "A squealing noise",
+      "Vibration caused by Imbalance"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "VIBRATION ANALYSIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 241,
+    "question": "Which Vibration Transducer employs a Coil with a Permanent Magnet to generate power?",
+    "options": [
+      "Velocity Transducer",
+      "Displacement Transducer",
+      "Fournier Transducer",
+      "Acceleration Transducer"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "VIBRATION ANALYSIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 242,
+    "question": "Given rim and face readings, what is the horizontal offset if 3:00 reads 0.009\" and 9:00 reads 0.003\"?",
+    "options": [
+      "0.003\"",
+      "0.012\"",
+      "0.006\"",
+      "0.016\""
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "VIBRATION ANALYSIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 243,
+    "question": "What can adversely affect the accuracy of laser alignment?",
+    "options": [
+      "Fluorescent lighting",
+      "Breezes",
+      "Steam",
+      "LED lighting"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "VIBRATION ANALYSIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 244,
+    "question": "The amount of water in a volume of air compared to the maximum amount it could contain is known as what?",
+    "options": [
+      "Relative suspension point",
+      "Standard humidity",
+      "Relative humidity",
+      "Saturation point"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "MEASUREMENT AND INSTRUMENTS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 245,
+    "question": "What is the decimal angle measurement given a Bevel Protractor reading of 4°10'?",
+    "options": [
+      "5.583333°",
+      "4.66666°",
+      "4.583333°",
+      "4.16666°"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "MEASUREMENT AND INSTRUMENTS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 246,
+    "question": "Given a micrometer reading, what would the measurement be?",
+    "options": [
+      "9.52 mm",
+      "19.52 mm",
+      "34.48 mm",
+      "34.52 mm"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "MEASUREMENT AND INSTRUMENTS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)",
+    "needsImage": true
+  },
+  {
+    "id": 247,
+    "question": "What does T.P.I. stand for when referring to mechanical fasteners?",
+    "options": [
+      "Torque Per Inch",
+      "Teeth Per Inch",
+      "Taper Per Inch",
+      "Threads Per Inch"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "MEASUREMENT AND INSTRUMENTS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 248,
+    "question": "The part of a thread identified by the letter G (minor diameter) is known as what?",
+    "options": [
+      "Thread Major Diameter",
+      "Thread Pitch Diameter",
+      "Thread Pitch",
+      "Thread Minor Diameter"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "MEASUREMENT AND INSTRUMENTS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 249,
+    "question": "A Center Punch has what included angle ground into its point?",
+    "options": [
+      "90 degrees",
+      "30 to 60 degrees",
+      "45 to 90 degrees",
+      "115 degrees"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "MEASUREMENT AND INSTRUMENTS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 250,
+    "question": "A Prick Punch has what included angle ground into its point?",
+    "options": [
+      "90 degrees",
+      "30 to 60 degrees",
+      "45 to 90 degrees",
+      "115 degrees"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "MEASUREMENT AND INSTRUMENTS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 251,
+    "question": "The gear component labelled by the marked point (D) is known as which of the following?",
+    "options": [
+      "Circular Pitch or Flank",
+      "Face Width",
+      "Face",
+      "Addendum"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "GEOMETRY AND DIMENSIONS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)",
+    "needsImage": true
+  },
+  {
+    "id": 252,
+    "question": "The gear component labelled by the marked point (A) is known as which of the following?",
+    "options": [
+      "Dedendum",
+      "Face",
+      "Tooth Thickness",
+      "Addendum"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "GEOMETRY AND DIMENSIONS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)",
+    "needsImage": true
+  },
+  {
+    "id": 253,
+    "question": "The gear component labelled by the marked point (G) is known as which of the following?",
+    "options": [
+      "Dedendum Circle",
+      "Addendum",
+      "Circular Pitch",
+      "Addendum Circle"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "GEOMETRY AND DIMENSIONS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)",
+    "needsImage": true
+  },
+  {
+    "id": 254,
+    "question": "The gear component labelled by the marked point (C) is known as which of the following?",
+    "options": [
+      "Top Land",
+      "Bottom Land",
+      "Addendum",
+      "Face Width"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "GEOMETRY AND DIMENSIONS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)",
+    "needsImage": true
+  },
+  {
+    "id": 255,
+    "question": "The WHMIS 2015 pictogram for Acute toxicity hazard indicates what?",
+    "options": [
+      "Explosive or explosive reactivity",
+      "Corrosive hazard",
+      "Acute toxicity hazard causing death or poisoning",
+      "Environmental hazard"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "SAFETY AND WHMIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 256,
+    "question": "In respect to WHMIS, who is responsible for providing appropriate workplace labels?",
+    "options": [
+      "The supplier",
+      "The employee",
+      "The employer",
+      "All shown here"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "SAFETY AND WHMIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 257,
+    "question": "When workers can be underneath an elevated work platform, what is the minimum height before toe-boards are required?",
+    "options": [
+      "3 meters",
+      "2.5 meters",
+      "3.5 meters",
+      "2 meters"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "SAFETY AND WHMIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 258,
+    "question": "What is the appropriate set up configuration for oxy acetylene torches?",
+    "options": [
+      "Tanks, Flashback Arrestors, Regulators, Hoses, Torches",
+      "Tanks, Regulators, Hoses, Reverse Flow valves, Torches",
+      "Tanks, Regulators, Reverse Flow valves, Hoses, Torches",
+      "Tanks, Regulators, Hoses, Flashback Arrestors, Torches"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "SAFETY AND WHMIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 259,
+    "question": "Which fire class symbol is for fires involving cooking oils and fats?",
+    "options": [
+      "Class A (combustible materials)",
+      "Class B (flammable liquids)",
+      "Class C (electrical)",
+      "Class K (cooking oils and fats)"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "SAFETY AND WHMIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 260,
+    "question": "Approved safety glasses in Canada must meet which standard?",
+    "options": [
+      "UVX Standard 47",
+      "ANSI Standard Z87",
+      "CSA Standard Z94.3",
+      "CAN Standard 47.3"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "SAFETY AND WHMIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 261,
+    "question": "An Angle Grinder should reach what minimum percentage of rated speed before being applied to the workpiece?",
+    "options": [
+      "50% of full speed",
+      "None offered here",
+      "80% of full speed",
+      "100% full speed"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "SAFETY AND WHMIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 262,
+    "question": "Which of the following should be done before mounting any grinding wheel?",
+    "options": [
+      "Verify blotter paper is on both sides",
+      "Verify wheel is rated for grinder RPM or greater",
+      "Verify wheel passes the \"Ring\" test",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "SAFETY AND WHMIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 263,
+    "question": "What does the grinding wheel code A60K8V represent?",
+    "options": [
+      "\"K\" represents Wheel Grade",
+      "\"8\" represents Wheel Structure",
+      "\"V\" represents Type of Bond",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "SAFETY AND WHMIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 264,
+    "question": "What is the appropriate procedure to repair a leak on a compressor outlet flange?",
+    "options": [
+      "None offered here",
+      "Tighten the flange using alternating bolt pattern during operation",
+      "Turn off and lock out the compressor and tighten the flange",
+      "Turn off and lock out the compressor, vent pressure and tighten using alternating bolt pattern"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "SAFETY AND WHMIS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 265,
+    "question": "What three types of hand taps are found in a tapping set?",
+    "options": [
+      "Blind, Cone and Taper",
+      "Bottoming, Plug and Taper",
+      "Blind, Plug and Taper",
+      "Bottoming, Cone and Taper"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "MAINTENANCE AND REPAIR",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 266,
+    "question": "How many threads are typically tapered on a Taper Tap?",
+    "options": [
+      "3 to 5 threads",
+      "1 to 1.5 threads",
+      "All threads",
+      "7 to 10 threads"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "MAINTENANCE AND REPAIR",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 267,
+    "question": "How many threads are typically tapered on a Plug Tap?",
+    "options": [
+      "1 to 1.5 threads",
+      "All threads",
+      "3 to 5 threads",
+      "7 to 10 threads"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "MAINTENANCE AND REPAIR",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 268,
+    "question": "How many threads are typically tapered on a Bottoming Tap?",
+    "options": [
+      "7 to 10 threads",
+      "1 to 1.5 threads",
+      "3 to 5 threads",
+      "All threads"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "MAINTENANCE AND REPAIR",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 269,
+    "question": "What does \"stick-out\" refer to in wire feed welding (MIG)?",
+    "options": [
+      "Distance from gas nozzle to end of wire",
+      "Distance from contact tube to end of wire",
+      "Distance from wire to limit of gas travel",
+      "Distance from end of contact tube to end of gas nozzle"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "MAINTENANCE AND REPAIR",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 270,
+    "question": "When welding with electrode negative and work positive, it is referred to as what?",
+    "options": [
+      "Pulse Reverse",
+      "DC Reverse",
+      "DC Straight",
+      "AC Straight"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "MAINTENANCE AND REPAIR",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 271,
+    "question": "What is the Bolt Grade of a bolt with 3 lines on the head?",
+    "options": [
+      "Grade 5",
+      "Grade 3",
+      "Grade 1",
+      "Grade 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "MAINTENANCE AND REPAIR",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)",
+    "needsImage": true
+  },
+  {
+    "id": 272,
+    "question": "What is the Bolt Grade of a bolt with no lines on the head?",
+    "options": [
+      "Grade 5",
+      "Grade 3",
+      "Grade 1",
+      "Grade 2"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "MAINTENANCE AND REPAIR",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)",
+    "needsImage": true
+  },
+  {
+    "id": 273,
+    "question": "What code best describes a packing arrangement with 2 packings, lantern ring, and 3 packings?",
+    "options": [
+      "23LG",
+      "2L3G",
+      "3L2G",
+      "None offered here"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "MAINTENANCE AND REPAIR",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 274,
+    "question": "To prevent packing damage, how should pump packings be installed on the shaft?",
+    "options": [
+      "Disassemble pump to install over shaft end",
+      "Open packing joint axially forming an \"S\" shape",
+      "Straighten packings then wrap",
+      "Open packing joint radially maintaining \"C\" shape"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "MAINTENANCE AND REPAIR",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 275,
+    "question": "What can be employed to help install packings into a snug stuffing box?",
+    "options": [
+      "Soak packings in water",
+      "Place packings on mandrel and roll to reduce diameter",
+      "Lubricate with approved lubricant and use tamp to install with even force",
+      "Lay packings flat and hammer to reduce cross-section"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "MAINTENANCE AND REPAIR",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 276,
+    "question": "How should a band saw weld be tested for brittleness prior to installation?",
+    "options": [
+      "Bend the weld and surrounding area slightly upward and downward",
+      "Twist the blade back and forth",
+      "Hold in vise and strike with ball peen hammer",
+      "Hold in vise and strike with soft faced hammer"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "MAINTENANCE AND REPAIR",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 277,
+    "question": "What is controlled by the Governor in a Steam Turbine?",
+    "options": [
+      "Fuel Valve/Throttle",
+      "Back Pressure Valve",
+      "Pressure Relief Valve",
+      "Steam Valve"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "TURBINES AND GOVERNORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 278,
+    "question": "Which device produces a whistling sound as a warning of excessive pressure in a steam turbine?",
+    "options": [
+      "Sentinel valve",
+      "Squelch valve",
+      "Trigger valve",
+      "Relief valve"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "TURBINES AND GOVERNORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 279,
+    "question": "What must occur before the turning gear is engaged with the turbine shaft?",
+    "options": [
+      "The turbine must be cooled",
+      "The turbine sentinel valve must be open",
+      "The turbine shaft and bearing must be separated by jacking oil",
+      "The turbine must be preheated"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "TURBINES AND GOVERNORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 280,
+    "question": "What is the purpose of the turning gear on a steam turbine?",
+    "options": [
+      "To rotate the turbine during maintenance",
+      "To eliminate shaft sagging and allow even preheating",
+      "To test the turbine before start-up",
+      "To engage the turbine with the generator"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "TURBINES AND GOVERNORS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 281,
+    "question": "In what units are filters on compressed air systems rated?",
+    "options": [
+      "Thousands of an inch",
+      "Mils (millimeters)",
+      "Grams",
+      "Microns"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "MISCELLANEOUS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 282,
+    "question": "What does the term \"electrical overload\" describe?",
+    "options": [
+      "Electrons flowing outside normal paths at greater amperage",
+      "Any condition where electron flow stops entirely",
+      "Electrons flowing on an external path with negligible resistance",
+      "Electrons flowing within normal paths but at greater amperage than rated"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "MISCELLANEOUS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 283,
+    "question": "Which device converts Alternating Current (AC) to Direct Current (DC)?",
+    "options": [
+      "Capacitor",
+      "Diode",
+      "Bridge Rectifier",
+      "Rheostat"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "MISCELLANEOUS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 284,
+    "question": "Which air drying process produces a corrosive briny liquid as it dries the air?",
+    "options": [
+      "Adsorption",
+      "Absorption",
+      "Refrigeration",
+      "Mechanical"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "MISCELLANEOUS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 285,
+    "question": "What gear drive is ideally suited for heavy loads, generates no axial thrust, and has parallel input/output shafts?",
+    "options": [
+      "Worm gear drive",
+      "Helical gear drive",
+      "Herringbone gear drive",
+      "Hypoid gear drive"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "category": "MISCELLANEOUS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 286,
+    "question": "What is the most efficient and effective way to inspect operating steam lines for build up or blockages?",
+    "options": [
+      "Ultrasonic testing",
+      "Radiographic testing",
+      "Eddy current testing",
+      "Thermographic testing"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "MISCELLANEOUS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 287,
+    "question": "Which non-destructive test is best suited for finding subsurface flaws on non- ferrous materials?",
+    "options": [
+      "Eddy current testing",
+      "Magnetic particle testing",
+      "Dye penetrant testing",
+      "Thermographic testing"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "category": "MISCELLANEOUS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 288,
+    "question": "An industrial mechanic installs a new water tank filled to the 15 foot level. What pressure should be expected at the bottom outlet?",
+    "options": [
+      "3.81 psi",
+      "5 psi",
+      "2.2 psi",
+      "6.5 psi"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "category": "MISCELLANEOUS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  },
+  {
+    "id": 289,
+    "question": "What type of maintenance program includes lubrication inspections and making small adjustments?",
+    "options": [
+      "Corrective",
+      "Preventative",
+      "Predictive",
+      "Break-down"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "category": "MISCELLANEOUS",
+    "source": "Red Seal Millwright Practice Exam (Maureci 2)"
+  }
+]
